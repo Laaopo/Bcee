@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bcee - Privacy Policy</title>
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-primary: #090514;
+            --bg-secondary: #120b24;
+            --primary: #6366f1;
+            --primary-hover: #4f46e5;
+            --accent: #eab308;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --border: rgba(99, 102, 241, 0.15);
+            --card-glass: rgba(18, 11, 36, 0.7);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-primary);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .brand-name {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+        }
+
+        /* Background Glows */
+        .ambient-glow {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(99, 102, 241, 0) 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glow-top {
+            top: -200px;
+            right: -200px;
+        }
+
+        .glow-bottom {
+            bottom: -200px;
+            left: -200px;
+        }
+
+        header {
+            padding: 2rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(12px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background-color: rgba(9, 5, 20, 0.8);
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 40px;
+            height: 40px;
+            background: linear-gradient(135deg, var(--primary), #a855f7);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+        }
+
+        .logo-icon svg {
+            width: 24px;
+            height: 24px;
+            fill: white;
+        }
+
+        .brand-name {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+            background: linear-gradient(to right, #ffffff, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .contact-btn {
+            background-color: var(--primary);
+            color: white;
+            padding: 0.6rem 1.4rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .contact-btn:hover {
+            background-color: var(--primary-hover);
+            box-shadow: 0 4px 20px rgba(99, 102, 241, 0.4);
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            padding: 5rem 5% 3rem 5%;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #ffffff, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .last-updated {
+            display: inline-block;
+            background-color: rgba(99, 102, 241, 0.1);
+            color: var(--primary);
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 5% 5rem 5%;
+            display: grid;
+            grid-template-columns: 280px 1fr;
+            gap: 3rem;
+        }
+
+        /* Navigation Sidebar */
+        .sidebar {
+            position: sticky;
+            top: 120px;
+            height: fit-content;
+        }
+
+        .nav-list {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .nav-item a {
+            display: block;
+            color: var(--text-muted);
+            text-decoration: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            font-size: 0.95rem;
+            border-left: 3px solid transparent;
+        }
+
+        .nav-item a:hover, .nav-item.active a {
+            color: var(--text-main);
+            background-color: rgba(255, 255, 255, 0.03);
+            border-left-color: var(--primary);
+        }
+
+        /* Content Section */
+        .content {
+            display: flex;
+            flex-direction: column;
+            gap: 3rem;
+        }
+
+        .section-card {
+            background: var(--card-glass);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 2.5rem;
+            backdrop-filter: blur(16px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .section-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 0.8rem;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .section-card h2 svg {
+            width: 28px;
+            height: 28px;
+            fill: var(--primary);
+        }
+
+        .section-card p {
+            color: var(--text-muted);
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+        }
+
+        .section-card ul {
+            list-style-type: none;
+            margin-bottom: 1.5rem;
+        }
+
+        .section-card li {
+            position: relative;
+            padding-left: 24px;
+            margin-bottom: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .section-card li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+
+        /* Interactive Grid for App Features & Data */
+        .features-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .feature-box {
+            background-color: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            border-radius: 12px;
+            padding: 1.5rem;
+            transition: all 0.3s ease;
+        }
+
+        .feature-box:hover {
+            border-color: var(--border);
+            transform: translateY(-2px);
+        }
+
+        .feature-box h3 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .feature-box p {
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Highlight box */
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(168, 85, 247, 0.1) 100%);
+            border: 1px solid var(--border);
+            padding: 1.5rem;
+            border-radius: 12px;
+            margin-top: 1.5rem;
+        }
+
+        .highlight-box h4 {
+            color: var(--text-main);
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            background-color: var(--bg-secondary);
+        }
+
+        /* Responsive Layout */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .sidebar {
+                display: none; /* Hide sidebar nav on mobile */
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+
+            .section-card {
+                padding: 1.8rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="ambient-glow glow-top"></div>
+    <div class="ambient-glow glow-bottom"></div>
+
+    <header>
+        <div class="logo-container">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24">
+                    <path d="M21 18v1c0 1.1-.9 2-2 2H5c-1.11 0-2-.9-2-2V5c0-1.1.89-2 2-2h14c1.1 0 2 .9 2 2v1h-9c-1.11 0-2 .9-2 2v8c0 1.1.89 2 2 2h9zm-9-2h10V8H12v8zm4-2.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/>
+                </svg>
+            </div>
+            <span class="brand-name">Bcee</span>
+        </div>
+        <a href="mailto:support@bcee.app" class="contact-btn">Support Contact</a>
+    </header>
+
+    <div class="hero">
+        <span class="last-updated">Last Updated: June 2026</span>
+        <h1>Privacy Policy</h1>
+        <p>Your trust is our priority. Read how Bcee handles, secures, and respects your data and app permissions.</p>
+    </div>
+
+    <div class="container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <ul class="nav-list">
+                <li class="nav-item active"><a href="#introduction">1. Introduction</a></li>
+                <li class="nav-item"><a href="#app-features">2. App Features & Details</a></li>
+                <li class="nav-item"><a href="#data-collection">3. Data We Collect</a></li>
+                <li class="nav-item"><a href="#permissions">4. Device Permissions</a></li>
+                <li class="nav-item"><a href="#data-security">5. Data Security</a></li>
+                <li class="nav-item"><a href="#cookies-storage">6. Local Storage</a></li>
+                <li class="nav-item"><a href="#third-parties">7. Third-Party Services</a></li>
+                <li class="nav-item"><a href="#contact">8. Contact Us</a></li>
+            </ul>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="content">
+            <!-- 1. Introduction -->
+            <section id="introduction" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/></svg>
+                    1. Introduction
+                </h2>
+                <p>Welcome to Bcee, a mobile savings group and payout bookkeeping assistant. We are committed to protecting the privacy of our users. This Privacy Policy details the types of information we collect, how we use it, and the security protocols established to protect your data.</p>
+                <p>By using the Bcee app, you agree to the collection and use of information in accordance with this policy.</p>
+            </section>
+
+            <!-- 2. App Features & Details -->
+            <section id="app-features" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M4 6H2v14c0 1.1.9 2 2 2h14v-2H4V6zm16-4H8c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H8V4h12v12z"/></svg>
+                    2. App Features & Details
+                </h2>
+                <p>Bcee is designed to simplify group savings bookkeeping (commonly known as Kametis or Chit Funds). The key capabilities of the application include:</p>
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <h3>Ledger Tracking</h3>
+                        <p>Allows group managers to log member deposits, track monthly collection states, and document payouts.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>Interactive Lucky Draw</h3>
+                        <p>Runs local, provably fair draws inside the app to select monthly payout winners transparently.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>Real-time Progress</h3>
+                        <p>Dashboard charts detailing collection targets vs. actual cash collected.</p>
+                    </div>
+                    <div class="feature-box">
+                        <h3>Local Statement Generation</h3>
+                        <p>Generates clean PDF passbook receipts on-device for members to track their contributions.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Data We Collect -->
+            <section id="data-collection" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+                    3. Data We Collect & How It's Used
+                </h2>
+                <p>We believe in data minimization. Bcee only collects information necessary to deliver our core features:</p>
+                <ul>
+                    <li><strong>Account Credentials:</strong> Email addresses and password hashes collected during sign-up to authenticate group managers securely.</li>
+                    <li><strong>Group Ledger Records:</strong> Names, mobile numbers, payment status, and payout records added by the group manager to compile the ledger.</li>
+                    <li><strong>Device Model details:</strong> Basic anonymous system logs to assist with bug resolution and crash diagnostics.</li>
+                </ul>
+                <div class="highlight-box">
+                    <h4>🔒 Privacy Promise</h4>
+                    <p>Bcee does NOT sell, rent, or trade your ledger records, contact names, or mobile numbers with any third-party marketing brokers or advertisers.</p>
+                </div>
+            </section>
+
+            <!-- 4. Device Permissions -->
+            <section id="permissions" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V10c0-1.1-.9-2-2-2zm-6 9c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2zm3.1-9H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2z"/></svg>
+                    4. Device Permissions
+                </h2>
+                <p>To run natively, Bcee requests the following permissions. You remain in complete control of these prompts:</p>
+                <ul>
+                    <li><strong>Biometric Authentication (Face ID / Touch ID):</strong> Used strictly to lock/unlock the app on launch. The actual biometric signature is processed entirely by the device's secure operating system API and is never transmitted or stored on our servers.</li>
+                    <li><strong>Internet Access:</strong> Required to sync ledger updates to your secure Supabase database cloud instance.</li>
+                    <li><strong>Local File Storage (Write Access):</strong> Used solely to save generated PDF statement receipts and CSV bookkeeping exports locally on your device for sharing.</li>
+                </ul>
+            </section>
+
+            <!-- 5. Data Security -->
+            <section id="data-security" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm0 10.99h7c-.53 4.12-3.28 7.79-7 8.94V12H5V6.3l7-3.11v8.8z"/></svg>
+                    5. Data Security
+                </h2>
+                <p>We establish industry-grade security measures to safeguard your information:</p>
+                <ul>
+                    <li><strong>Row-Level Security (RLS):</strong> Our database is locked down with strict PostgreSQL owner-only rules. Anonymous users cannot scrape or query any tables.</li>
+                    <li><strong>Restricted Member Portal:</strong> Members can only view their own payment histories using a secure 6-character Passbook Code. A server-side RPC function prevents a member from accessing other members' financial records.</li>
+                    <li><strong>Transport Encryption:</strong> All data sent between the mobile client and Supabase servers is protected using Secure Socket Layer (SSL/TLS) encryption.</li>
+                </ul>
+            </section>
+
+            <!-- 6. Local Storage & Caching -->
+            <section id="cookies-storage" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M4 15h16v-2H4v2zm0 4h16v-2H4v2zm0-8h16V9H4v2zm0-6v2h16V5H4z"/></svg>
+                    6. Local Storage & Caching
+                </h2>
+                <p>Bcee utilizes standard local storage (SharedPreferences) to store user preferences and cached ledger lists. This allows the app to load instantly and supports fully offline editing. When offline, changes are written to an encrypted offline queue and synced to Supabase when connection is restored.</p>
+                <p>No cookies or persistent tracking pixels are utilized in the mobile application.</p>
+            </section>
+
+            <!-- 7. Third-Party Services -->
+            <section id="third-parties" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H7c0-2.76 2.24-5 5-5s5 2.24 5 5c0 1.04-.42 1.99-1.07 2.75z"/></svg>
+                    7. Third-Party Services
+                </h2>
+                <p>We work with trusted services to host database infrastructures and deliver ads:</p>
+                <ul>
+                    <li><strong>Supabase:</strong> Provides secure user authentication and Postgres database hosting. View the <a href="https://supabase.com/privacy" target="_blank" style="color: var(--primary);">Supabase Privacy Policy</a>.</li>
+                    <li><strong>Google AdMob:</strong> Serves standard banner advertisements. AdMob may collect anonymous device identifiers to show relevant, non-personalized advertising content. View the <a href="https://policies.google.com/privacy" target="_blank" style="color: var(--primary);">Google Privacy Policy</a>.</li>
+                </ul>
+            </section>
+
+            <!-- 8. Contact Us -->
+            <section id="contact" class="section-card">
+                <h2>
+                    <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    8. Contact Us
+                </h2>
+                <p>If you have any questions or suggestions regarding this Privacy Policy or Bcee's data practices, please reach out to us at:</p>
+                <div class="highlight-box" style="text-align: center;">
+                    <p style="margin-bottom: 0.5rem; font-weight: 600; color: white;">Bcee Support Team</p>
+                    <p style="margin-bottom: 0; font-size: 1.1rem;"><a href="mailto:support@bcee.app" style="color: var(--primary); text-decoration: none;">support@bcee.app</a></p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Bcee. All rights reserved.</p>
+    </footer>
+
+    <!-- Interactive navigation highlighter script -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const sections = document.querySelectorAll('section');
+            const navItems = document.querySelectorAll('.nav-item');
+
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if (pageYOffset >= (sectionTop - 150)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+
+                navItems.forEach(item => {
+                    item.classList.remove('active');
+                    const link = item.querySelector('a').getAttribute('href').substring(1);
+                    if (link === current) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
